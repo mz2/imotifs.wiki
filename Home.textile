@@ -42,7 +42,7 @@ iMotifs includes an integrated <a href="http://www.sanger.ac.uk/Software/analysi
 
 h2. Download iMotifs
 
-<a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.2.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.2 from here.</a>
+<a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.4.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.4 from here.</a>
 
 *Installation*: double-click the downloaded DMG package in Finder and drag to Applications.
 
