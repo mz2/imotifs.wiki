@@ -130,8 +130,4 @@ The project has been moved over to GitHub and there are no dependencies between 
 <li>Press the Build button.</li>
 </ol>
 
-<p>If you have problems getting iMotifs to compile or run, or you want to post a patch, please <a href="http://groups.google.com/group/imotifs">the iMotifs mailing list</a>.
-
-h2. LibXMS
-
-We provide a 
+<p>If you have problems getting iMotifs to compile or run, or you want to post a patch, please <a href="http://groups.google.com/group/imotifs">email the iMotifs mailing list</a>.
