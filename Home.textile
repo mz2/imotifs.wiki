@@ -53,7 +53,7 @@ h3. Analysis tools
 
 iMotifs includes an integrated <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> (<a href="http://nar.oxfordjournals.org/cgi/content/full/33/5/1445">Down et al, 2005</a>) motif inference suite as well as a previously unpublished motif analysis package <a href="http://www.derkholm.net/svn/repos/nmica-extra/">nmica-extra</a>.
 
-h2. Download iMotifs
+h2(#download). Download iMotifs
 
 <a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.5.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.5 from here.</a>
 
