@@ -65,13 +65,21 @@ See [[Getting Started]] for a beginner's guide to using iMotifs.
 h2. License
 
 <p>
-iMotifs is licensed under the <a href="http://www.gnu.org/licenses/lgpl-3.0-standalone.html">GNU Lesser General Public License Version 3</a>.  
+iMotifs is licensed under the <a href="http://www.gnu.org/licenses/lgpl-3.0-standalone.html">GNU Lesser General Public License Version 3</a>.
 </p>
+
+h2. Included libraries
+
+We'd like to warmly thank the authors of the following libraries that are linked to and packaged with iMotifs:
+
+* <a href="http://www.bioinformatics.org/biococoa/">BioCocoa</a>: sequence file parsing
+* <a href="http://github.com/aptiva/activerecord">ActiveRecord</a>: Ensembl database connectivity
+* <a href="http://brandonwalkin.com/bwtoolkit/">BWToolkit</a>: transparent panels and UI widgets. 
+* Updates are served with <a href="http://drnic.github.com/choctop/">Choctop</a> and <a href="http://sparkle.andymatuschak.org/">Sparkle</a>
 
 <h2>Contribute</h2>
 
-<p>Is your favourite feature missing? Your contributions to iMotifs are of course welcome! Here's instructions for getting iMotifs to compile to help you get started:  
-</p>
+Is your favourite feature missing? Your contributions to iMotifs are of course welcome! Here's instructions for getting iMotifs to compile to help you get started:  
 
 <h3>Compiling iMotifs</h3>
 
