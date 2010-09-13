@@ -51,9 +51,17 @@ Below you'll find some screencast videos and screenshots of iMotifs. For more sc
 
 <h3>Screencasts</h3>
 
+*Searching and aligning GATA motifs*
+
 <object width="425" height="344"><param name="movie" value="http://www.youtube.com/v/1V_SzcCqmkg&hl=en&fs=1&"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/1V_SzcCqmkg&hl=en&fs=1&" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="425" height="344"></embed></object>
 
+<br/>
+
+*Editing motif annotations*
+
 <object width="425" height="344"><param name="movie" value="http://www.youtube.com/v/tTffz_GXqlg&hl=en&fs=1&"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/tTffz_GXqlg&hl=en&fs=1&" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="425" height="344"></embed></object>
+
+*Motif set thumbnails and QuickLook previewing*
 
 <object width="425" height="344"><param name="movie" value="http://www.youtube.com/v/K4CCNrbya7U&hl=en&fs=1&"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/K4CCNrbya7U&hl=en&fs=1&" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="425" height="344"></embed></object>
 
