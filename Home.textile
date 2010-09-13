@@ -6,7 +6,7 @@ h1(#app). iMotifs - sequence motif editor for the Mac
 
 *iMotifs* is a powerful yet easy to use sequence motif viewer and editor for the Apple Mac computers (Leopard or later). iMotifs is a research tool for computational biologists that allows viewing, editing and analysing XMS formatted sequence motif set files (position weight matrices). *Read the [[Getting Started]] guide for basic usage instructions.*
 
-<a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.4.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.4 from here.</a>
+<a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.5.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.5 from here.</a>
 
 *Installation*: double-click the downloaded DMG package in Finder and drag to Applications.
 
@@ -54,7 +54,7 @@ iMotifs includes an integrated <a href="http://www.sanger.ac.uk/Software/analysi
 
 h2. Download iMotifs
 
-<a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.4.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.4 from here.</a>
+<a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.5.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.5 from here.</a>
 
 *Installation*: double-click the downloaded DMG package in Finder and drag to Applications.
 
