@@ -38,6 +38,8 @@ h2. Download iMotifs
 
 This development build is regularly and automatically updated (using <a href="http://sparkle.andymatuschak.org/">Sparkle</a>). You can read more about changes between versions it in the <a href="release_notes.html">release notes</a>.
 
+h3. Installing the QuickLook plugin (optional) 
+
 # Drag the plugin from the installation package to */Library/QuickLook* or to *~/Library/QuickLook* (you might have to create the QuickLook directory under your home directory if it's not there already) 
 # Restart Finder (or log out and back in)
 
