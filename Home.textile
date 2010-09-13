@@ -8,6 +8,10 @@ h1(#app). iMotifs - sequence motif editor for the Mac
 
 *Read the [[Getting Started with iMotifs]] guide for basic usage instructions.*
 
+How to cite iMotifs?
+
+*Matias Piipari , Thomas A. Down , Harpreet Saini , Anton Enright , and Tim J.P. Hubbard* "iMotifs: an integrated sequence motif visualization and analysis environment":http://bioinformatics.oxfordjournals.org/cgi/content/abstract/btq026v1 Bioinformatics Advance Access published on January 26, 2010, DOI 10.1093/bioinformatics/btq026.
+
 <a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.5.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.5 from here.</a>
 
 *Installation*: double-click the downloaded DMG package in Finder and drag to Applications.
@@ -24,15 +28,6 @@ Each of the libraries includes basic installation instructions, information abou
 * [[LibXMS for Objective-C]].
 
 Java support for reading and writing XMS formatted sequence motif files is available as part of <a href="http://biojava.org">BioJava</a>.
-
-h2. How to cite iMotifs or libxms
-
-If you plan to use iMotifs or libxms in a published article, please include a citation to the iMotifs paper in Bioinformatics.
-
-*Matias Piipari , Thomas A. Down , Harpreet Saini , Anton Enright , and Tim J.P. Hubbard*
-iMotifs: an integrated sequence motif visualization and analysis environment. January 26, 2010, DOI 10.1093/bioinformatics/btq026.
-
-"Here's the citation in bibtex.":http://bioinformatics.oxfordjournals.org/cgi/citmgr?type=bibtex&gca=bioinfo;btq026
 
 h2. iMotifs features
 
