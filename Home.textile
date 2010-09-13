@@ -48,9 +48,7 @@ This development build is regularly and automatically updated (using <a href="ht
 <li><a rel="lightbox" title="You can discover motifs with iMotifs with the integrated NestedMICA motif discovery tool." href="http://imotifs.pearcomp.com/ images/screenshots/screenshot-3.png"><img src="http://imotifs.pearcomp.com/images/screenshots/screenshot-3-thumb.jpg"/></a></li>
 </ul>
 
-<br style="height:10px"/>
-<hr/>
-<br style="height:10px"/>
+For more recent screenshots, see the <a href="http://github.com/mz2/imotifs/downloads">Downloads page</a> and the [[Getting Started]] guide.
 
 h2. Getting Started with iMotifs
 
