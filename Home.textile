@@ -22,6 +22,10 @@ h3. Analysis tools
 * Present motif multiple alignments: you can move motifs, or load files containing offsets.
 * Calculate motif multiple alignments (the package <a href="http://www.derkholm.net/svn/repos/nmica-extra">nmica-extra</a> that does the alignment is integrated to the application)
 * Drag in sequence FASTA files to discover sequence motifs with NestedMICA (uses an integrated <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> motif finder for this)
+* Retrieve promoter / 3' UTR sequence from Ensembl (allows for keyword searching)
+* Retrieve ChIP-seq peak sequence from Ensembl (MACS/SWEMBL/FindPeaks formats supported)
+* Assign motif significance score threshold
+* Calculate motif overrepresentation in a positive versus a negative sequence set (ROC-AUC value)
 * It's multithreaded: you can keep working on motifs whilst multiple alignments or motif-motif matches are being computed.</li>
 
 
