@@ -26,13 +26,14 @@ h2. iMotifs features
 
 h3. Viewing and editing
 
-* View sequence logos for motifs.
-* View motif hits in a set of sequences.
-* Annotate motifs with freeform metadata (e.g. notes, TRANSFAC accessions, etc).
+* View sequence logos for motifs
+* View motif hits in a set of sequences
+* Annotate motifs with freeform metadata (e.g. notes, TRANSFAC accessions, etc)
 * Rename motifs easily either individually or in batch (add prefixes, suffixes)
 * Add pseudocounts to motifs
 * Reverse complement motifs
 * PDF output
+* TRANSFAC formatted motif file import and export support
 * Printing support
 * Search by motif name or consensus sequence
 * <a href="http://www.apple.com/macosx/features/quicklook.html">QuickLook</a> plugin for viewing motif files with Finder and other QuickLook supporting applications (e.g. the <a href="http://cyberduck.ch/">Cyberduck</a> SFTP client)
