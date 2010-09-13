@@ -8,6 +8,10 @@ h1. iMotifs - sequence motif editor for the Mac
 
 *Installation*: double-click the downloaded DMG package in Finder and drag to Applications.
 
+h2. LibXMS
+
+We also provide an API for dealing with XMS formatted motif data with <a href="http://github.com/mz2/imotifs/tree/master/libxms-perl/">Perl</a>, <a href="http://github.com/mz2/imotifs/tree/master/libxms-ruby/">Ruby</a> and <a href="http://github.com/mz2/imotifs/tree/master/libxms-perl/R">R</a> languages for input and output of and visualisation of sequence logos. Java support for XMS is available as part of the <a href="http://www.biojava.org">Biojava</a> library.
+
 h3. Viewing and editing
 
 * View sequence logos for motifs.
@@ -125,3 +129,7 @@ The project has been moved over to GitHub and there are no dependencies between 
 </ol>
 
 <p>If you have problems getting iMotifs to compile or run, or you want to post a patch, please <a href="http://groups.google.com/group/imotifs">the iMotifs mailing list</a>.
+
+h2. LibXMS
+
+We provide a 
