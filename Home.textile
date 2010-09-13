@@ -23,6 +23,8 @@ Each of the libraries includes basic installation instructions, information abou
 * [[LibXMS for R]]
 * [[LibXMS for Objective-C]].
 
+Java support for reading and writing XMS formatted sequence motif files is available as part of <a href="http://biojava.org">BioJava</a>.
+
 h2. How to cite iMotifs or libxms
 
 If you plan to use iMotifs or libxms in a published article, please include a citation to the iMotifs paper in Bioinformatics.
@@ -31,9 +33,6 @@ If you plan to use iMotifs or libxms in a published article, please include a ci
 iMotifs: an integrated sequence motif visualization and analysis environment. January 26, 2010, DOI 10.1093/bioinformatics/btq026.
 
 "Here's the citation in bibtex.":http://bioinformatics.oxfordjournals.org/cgi/citmgr?type=bibtex&gca=bioinfo;btq026
-
-
-Java support for reading and writing XMS formatted sequence motif files is available as part of <a href="http://biojava.org">BioJava</a>.
 
 h2. iMotifs features
 
