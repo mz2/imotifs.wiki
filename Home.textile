@@ -52,7 +52,27 @@ This development build is regularly and automatically updated (using <a href="ht
 <hr/>
 <br style="height:10px"/>
 
-<h2>License</h2>
+h2. Getting Started with iMotifs : Tutorial
+
+h3. Opening motif files
+
+iMotifs uses a simple XML-based format called XMS for representing sequence motifs (either DNA or protein position weight matrices). You can open motif set files by dragging them to the Dock icon or by choosing *File -> Open*. A list of recently opened files is also stored.
+
+h3. Viewing and navigating motif sets
+
+The motif set dialog is the most central component of iMotifs which is used for viewing and searching motifs. A sequence logo and the motif name is shown for each motif. A search box is shown in the upper right corner.
+
+h3. Motif inference
+
+You can use the NestedMICA motif discovery algorithm to infer sequence motifs. This is easiest done by dragging a FASTA formatted sequence file to the iMotifs icon in the Dock. Alternative you can open the motif discovery tool from the manu at *Analysis -> Discover Motifs From Sequences*.
+
+Sequence motif inference with NestedMICA requires a separate step of estimating a so-called background model for the sequences. 
+
+h3. Viewing and editing annotations
+
+The XMS format allows for storing free-form annotations alongside the motifs and iMotifs can be used for viewing and editing the annotations . Press *Cmd+D* for viewing the annotations drawer. Press the *+* button to add a new annotation key and the *-* button to remove one.
+
+h2.License
 
 <p>
 iMotifs is licensed under the <a href="http://www.gnu.org/licenses/lgpl-3.0-standalone.html">GNU Lesser General Public License Version 3</a>.  
