@@ -73,7 +73,7 @@ h2. Included libraries
 We'd like to warmly thank the authors of the following libraries that are linked to and packaged with iMotifs:
 
 * <a href="http://www.bioinformatics.org/biococoa/">BioCocoa</a>: sequence file parsing
-* <a href="http://github.com/aptiva/activerecord">ActiveRecord</a>: Ensembl database connectivity
+* <a href="http://github.com/aptiva/activerecord">ActiveRecord</a>: SQL database connectivity
 * <a href="http://brandonwalkin.com/bwtoolkit/">BWToolkit</a>: transparent panels and UI widgets. 
 * Updates are served with <a href="http://drnic.github.com/choctop/">Choctop</a> and <a href="http://sparkle.andymatuschak.org/">Sparkle</a>
 
