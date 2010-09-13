@@ -89,7 +89,10 @@ For example, the above motif matrix can be represented in XMS format as shown be
    <threshold>0</threshold>
    <prop>
       <key>species</key>
-      <value>human</value></prop></motif></motifset>
+      <value>human</value>
+   </prop>
+</motif>
+</motifset>
 </code></pre>
 <h3>Perl XMS Libraries</h3>
 iMotifs contains XMS perl modules for converting the motif matrices to XMS and String formats and vice-versa.
