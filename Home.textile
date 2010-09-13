@@ -31,10 +31,9 @@ h2. Download iMotifs
 
 *Installation*: double-click the downloaded package in Finder and drag to Applications.
 
+This development build is regularly and automatically updated (using <a href="http://sparkle.andymatuschak.org/">Sparkle</a>). You can read more about changes between versions it in the <a href="release_notes.html">release notes</a>.
 
-Please note that iMotifs is still fairly early in its development and therefore the only build made available for now is a regularly updated development release that gets automatic updates (using <a href="http://sparkle.andymatuschak.org/">Sparkle</a>). You can read more about changes between versions it in the <a href="release_notes.html">release notes</a>.
-
-<p>Please report issues you experience to <a href="mailto:mp4@sanger.ac.uk">mp4@sanger.ac.uk</a>.
+<p>Please report issues you experience to <a href="http://groups.google.com/group/imotifs">the iMotifs mailing list</a>.
 
 <h2>See it in action</h2>
 
@@ -73,11 +72,4 @@ Compiling iMotifs just got a bit easier: the project has been moved over to GitH
 <li>Press the Build button.</li>
 </ol>
 
-<p>If you have problems getting iMotifs to compile or run, or you want to post a patch, please <a href="#contact">contact the author</a>.</p>
-
-<h2>Contact the author</h2>
-
-<a name="#contact"></a>
-<p>iMotifs is developed by a lonesome computational biology graduate student <a href="matias@piipari.net">Matias Piipari</a>, currently based at the <a href="http://www.sanger.ac.uk">Wellcome Trust Sanger Institute</a>. I'm happy to answer your questions and receive feedback about iMotifs <a href="mailto:matias@piipari.net">by email</a>.</p>
-
-<p>You can also <a href="http://www.twitter.com/mz2">follow me on Twitter</a> if you're really keen to find out about what might be going on with iMotifs.</p>
+<p>If you have problems getting iMotifs to compile or run, or you want to post a patch, please <a href="http://groups.google.com/group/imotifs">the iMotifs mailing list</a>.
