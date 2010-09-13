@@ -56,7 +56,7 @@ h2. Getting Started with iMotifs
 
 See [[Getting Started]] for a starter's guide to using iMotifs.
 
-h2.License
+h2. License
 
 <p>
 iMotifs is licensed under the <a href="http://www.gnu.org/licenses/lgpl-3.0-standalone.html">GNU Lesser General Public License Version 3</a>.  
