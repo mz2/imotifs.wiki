@@ -2,27 +2,25 @@ h1. iMotifs - sequence motif editor for the Mac
 
 *iMotifs* is a powerful yet easy to use sequence motif viewer and editor for the Apple Mac computers. iMotifs is a research tool for computational biologists that allows viewing, editing and analysing XMS formatted sequence motif set files (position weight matrices). 
 
-Here's a list of the major features:
-* Viewing and editing
-** View sequence logos for motifs.
-** Annotate motifs with freeform metadata (e.g. notes, TRANSFAC accessions, etc).
-** Rename motifs easily either individually or in batch (add prefixes, suffixes)
-** Add pseudocounts to motifs
-** Reverse complement motifs
-** PDF output
-** Printing support
-** Search by motif name or consensus sequence
-** <a href="http://www.apple.com/macosx/features/quicklook.html">QuickLook</a> plugin for viewing motif files with Finder and other QuickLook supporting applications (e.g. the <a href="http://cyberduck.ch/">Cyberduck</a> SFTP client)
-** Drag &amp; Drop motifs between motif sets in iMotifs, or to Finder</li>
+h2. Here's a list of the major features:
+h3. Viewing and editing
+* View sequence logos for motifs.
+* Annotate motifs with freeform metadata (e.g. notes, TRANSFAC accessions, etc).
+* Rename motifs easily either individually or in batch (add prefixes, suffixes)
+* Add pseudocounts to motifs
+* Reverse complement motifs
+* PDF output
+* Printing support
+* Search by motif name or consensus sequence
+* <a href="http://www.apple.com/macosx/features/quicklook.html">QuickLook</a> plugin for viewing motif files with Finder and other QuickLook supporting applications (e.g. the <a href="http://cyberduck.ch/">Cyberduck</a> SFTP client)
+* Drag &amp; Drop motifs between motif sets in iMotifs, or to Finder</li>
 
-<h3>Analysis tools</h3>
-<ul>
-<li>Find closest matching or reciprocally matching motif pairs between motif sets (distance metric from <a href="http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.0030007">Down et al, 2007</a>)</li>
-<li>Present motif multiple alignments: you can move motifs, or load files containing offsets.</li>
-<li>Calculate motif multiple alignments (the package <a href="http://www.derkholm.net/svn/repos/nmica-extra">nmica-extra</a> that does the alignment is integrated to the application)</li>
-<li>Drag in sequence FASTA files to discover sequence motifs with NestedMICA (uses an integrated <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> motif finder for this)</li>
-<li>It's multithreaded: you can keep working on motifs whilst multiple alignments or motif-motif matches are being computed.</li>
-</ul>
+h3. Analysis tools
+* Find closest matching or reciprocally matching motif pairs between motif sets (distance metric from <a href="http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.0030007">Down et al, 2007</a>)
+* Present motif multiple alignments: you can move motifs, or load files containing offsets.
+* Calculate motif multiple alignments (the package <a href="http://www.derkholm.net/svn/repos/nmica-extra">nmica-extra</a> that does the alignment is integrated to the application)
+* Drag in sequence FASTA files to discover sequence motifs with NestedMICA (uses an integrated <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> motif finder for this)
+* It's multithreaded: you can keep working on motifs whilst multiple alignments or motif-motif matches are being computed.</li>
 
 
 <h2>Download iMotifs</h2>
