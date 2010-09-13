@@ -50,6 +50,8 @@ Below you'll find some screencast videos and screenshots of iMotifs. For more sc
 
 <object width="425" height="344"><param name="movie" value="http://www.youtube.com/v/tTffz_GXqlg&hl=en&fs=1&"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/tTffz_GXqlg&hl=en&fs=1&" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="425" height="344"></embed></object>
 
+<object width="425" height="344"><param name="movie" value="http://www.youtube.com/v/K4CCNrbya7U&hl=en&fs=1&"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/K4CCNrbya7U&hl=en&fs=1&" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="425" height="344"></embed></object>
+
 <h3>Screenshots</h3>
 
 <a title="iMotifs showing three different motif sets, presenting TRANSFAC motifs along with annotations." href="http://imotifs.pearcomp.com/images/screenshots/screenshot-1.png"><img src="http://imotifs.pearcomp.com/images/screenshots/screenshot-1-thumb.jpg" width="130"/></a>
