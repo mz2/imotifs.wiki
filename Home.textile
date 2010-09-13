@@ -2,8 +2,10 @@ h1. iMotifs - sequence motif editor for the Mac
 
 *iMotifs* is a powerful yet easy to use sequence motif viewer and editor for the Apple Mac computers. iMotifs is a research tool for computational biologists that allows viewing, editing and analysing XMS formatted sequence motif set files (position weight matrices). 
 
-h2. Here's a list of the major features:
+*Here's a list of the major features:*
+
 h3. Viewing and editing
+
 * View sequence logos for motifs.
 * Annotate motifs with freeform metadata (e.g. notes, TRANSFAC accessions, etc).
 * Rename motifs easily either individually or in batch (add prefixes, suffixes)
@@ -23,15 +25,14 @@ h3. Analysis tools
 * It's multithreaded: you can keep working on motifs whilst multiple alignments or motif-motif matches are being computed.</li>
 
 
-<h2>Download iMotifs</h2>
+h2. Download iMotifs
 
-<p>
-<a href="iMotifs-0.1.7.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.1.7 from here.</a></p>
+<a href="iMotifs-0.1.7.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.1.7 from here.</a>
 
-<p><strong>Installation</strong>: double-click the downloaded package in Finder and drag to Applications.
-</p>
+*Installation*: double-click the downloaded package in Finder and drag to Applications.
 
-<p><strong>Please note that iMotifs is still fairly early in its development and therefore the only build made available for now is a regularly updated development release that gets automatic updates (using <a href="http://sparkle.andymatuschak.org/">Sparkle</a>). You can read more about changes between versions it in the <a href="release_notes.html">release notes</a>.</p>
+
+Please note that iMotifs is still fairly early in its development and therefore the only build made available for now is a regularly updated development release that gets automatic updates (using <a href="http://sparkle.andymatuschak.org/">Sparkle</a>). You can read more about changes between versions it in the <a href="release_notes.html">release notes</a>.
 
 <p>Please report issues you experience to <a href="mailto:mp4@sanger.ac.uk">mp4@sanger.ac.uk</a>.
 
