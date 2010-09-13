@@ -22,7 +22,7 @@ h3. Analysis tools
 * Present motif multiple alignments: you can move motifs, or load files containing offsets.
 * Calculate motif multiple alignments
 * Drag in sequence FASTA files to discover sequence motifs with NestedMICA
-* Retrieve promoter / 3' UTR sequence from Ensembl (allows for keyword searching)
+* Retrieve promoter / 3' UTR sequence from <a href="http://www.ensembl.org">Ensembl</a> using annotations (allows for keyword searching)
 * Retrieve sequence features (GFF) and ChIP-seq peak sequences (<a href="http://www.ebi.ac.uk/~swilder/SWEMBL/">SWEMBL</a>/<a href="http://liulab.dfci.harvard.edu/MACS/00README.html">MACS</a>/<a href="http://www.bcgsc.ca/platform/bioinfo/software/findpeaks">FindPeaks</a>) from <a href="http://www.ensembl.org/">Ensembl</a>
 * Assign motif significance score threshold
 * Calculate motif overrepresentation in a positive versus a negative sequence set (ROC-AUC value)
@@ -71,7 +71,10 @@ iMotifs is licensed under the <a href="http://www.gnu.org/licenses/lgpl-3.0-stan
 
 h2. Included libraries
 
-We'd like to warmly thank the authors of the following libraries that are linked to and packaged with iMotifs:
+* <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> (<a href="http://nar.oxfordjournals.org/cgi/content/full/33/5/1445">Down et al, 2005</a>) motif inference. Note that the NestedMICA build currently included with iMotifs is <a href="http://www.derkholm.net/svn/repos/nmica/branches/mp4-13112008/">Matias Piipari's development branch</a>.  
+* a previously unpublished crossplatform (Java based) motif analysis package <a href="http://www.derkholm.net/svn/repos/nmica-extra/">nmica-extra</a> (includes motif alignment, sequence retrieval etc).
+
+We'd also like to warmly thank the authors of the following libraries that are linked to and packaged with iMotifs:
 
 * <a href="http://www.bioinformatics.org/biococoa/">BioCocoa</a>: sequence file parsing
 * <a href="http://github.com/aptiva/activerecord">ActiveRecord</a>: SQL database connectivity
@@ -84,11 +87,13 @@ Is your favourite feature missing? Your contributions to iMotifs are of course w
 
 <h3>Compiling iMotifs</h3>
 
-Compiling iMotifs just got a bit easier: the project has been moved over to GitHub and there are no dependencies between different Xcode projects anymore. All you need to do in addition to installing the developer tools and checking out the iMotifs project is to get <a href="http://sparkle.andymatuschak.org/">Sparkle</a> and <a href="http://brandonwalkin.com/bwtoolkit/">BWToolkit</a>, and then download and build the iMotifs project. In more detail:
+The project has been moved over to GitHub and there are no dependencies between different Xcode projects anymore. After installing the developer tools and cloning the iMotifs project repository you need to get a check out of the <a href="http://www.derkholm.net/svn/repos/nmica/branches/mp4-13112008/">NestedMICA</a> and <a href="http://www.derkholm.net/svn/repos/nmica-extra/">nmica-extra</a> packages, and download the external dependencies <a href="http://sparkle.andymatuschak.org/">Sparkle</a> and <a href="http://brandonwalkin.com/bwtoolkit/">BWToolkit</a>. Now you're ready to build the iMotifs project. In more detail:
 <ol>
 <li>Install <a href="http://developer.apple.com/technology/xcode.html">Xcode</a>. You'll need OS X 10.5 and Xcode 3.1 (or later).</li> 
 <li>Open up the Terminal app</li>
 <li>Check out iMotifs:<pre>git clone http://www.github.com/mz2/imotifs</pre></li>
+<li>Check out Matias Piipari's NestedMICA development branch: <pre>svn checkout http://www.derkholm.net/svn/repos/nmica/branches/mp4-13112008/ nmica-dev</pre></li>
+<li>Check out the nmica-extra motif analysis package: <pre>svn checkout http://www.derkholm.net/svn/repos/nmica-extra/</pre>
 <li>Follow the <a href="http://sparkle.andymatuschak.org/">the Sparkle framework</a> installation instructions.
 <li>Install <a href="http://brandonwalkin.com/bwtoolkit/">the BWToolkit framework</a> installation instructions.
 <li>Open iMotifs in Xcode: <pre>open imotifs/iMotifs.xcodeproj</pre></li>
