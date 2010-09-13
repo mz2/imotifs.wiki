@@ -52,12 +52,13 @@ Below you'll find some screencast videos and screenshots of iMotifs. For more sc
 
 <h3>Screenshots</h3>
 
-<a rel="lightbox" title="iMotifs showing three different motif sets, presenting TRANSFAC motifs along with annotations." href="http://imotifs.pearcomp.com/images/screenshots/screenshot-1.png"><img src="http://imotifs.pearcomp.com/images/screenshots/screenshot-1-thumb.jpg"/></a>
+<a title="iMotifs showing three different motif sets, presenting TRANSFAC motifs along with annotations." href="http://imotifs.pearcomp.com/images/screenshots/screenshot-1.png"><img src="http://imotifs.pearcomp.com/images/screenshots/screenshot-1-thumb.jpg"/></a>
 
-<a rel="lightbox" title="You can mark motifs with colours." href="images/screenshots/screenshot-2.png"><img src="http://imotifs.pearcomp.com/images/screenshots/screenshot-2-thumb.jpg"/></a>
+<a title="Another shot of the iMotifs motif dialog view, as well as the NestedMICA motif inference configuration dialog." href="http://cloud.github.com/downloads/mz2/imotifs/imotifs-screenshot.png"><img src="http://cloud.github.com/downloads/mz2/imotifs/imotifs-screenshot.png" width="100"/></a>
 
-<a rel="lightbox" title="You can discover motifs with iMotifs with the integrated NestedMICA motif discovery tool." href="http://imotifs.pearcomp.com/ images/screenshots/screenshot-3.png"><img src="http://imotifs.pearcomp.com/images/screenshots/screenshot-3-thumb.jpg"/></a>
+<a title="You can retrieve promoter sequence directly from the Ensembl database." href="http://cloud.github.com/downloads/mz2/imotifs/ensembl_seq_retrieval.png"><img src="http://cloud.github.com/downloads/mz2/imotifs/ensembl_seq_retrieval.png"/></a>
 
+<a title="There's even a QuickLook plugin" href="http://cloud.github.com/downloads/mz2/imotifs/imotifs_quicklook.png"><img src="http://cloud.github.com/downloads/mz2/imotifs/imotifs_quicklook.png"/></a>
 
 h2. Getting Started with iMotifs
 
