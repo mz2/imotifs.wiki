@@ -6,7 +6,7 @@ h1. iMotifs - sequence motif editor for the Mac
 
 <a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.4.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.4 from here.</a>
 
-*Installation*: double-click the downloaded package in Finder and drag to Applications.
+*Installation*: double-click the downloaded DMG package in Finder and drag to Applications.
 
 h3. Viewing and editing
 
@@ -38,7 +38,7 @@ h2. Download iMotifs
 
 <a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.2.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.2 from here.</a>
 
-*Installation*: double-click the downloaded package in Finder and drag to Applications.
+*Installation*: double-click the downloaded DMG package in Finder and drag to Applications.
 
 This development build is regularly and automatically updated (using <a href="http://sparkle.andymatuschak.org/">Sparkle</a>). You can read more about changes between versions it in the <a href="release_notes.html">release notes</a>.
 
