@@ -38,6 +38,9 @@ h2. Download iMotifs
 
 This development build is regularly and automatically updated (using <a href="http://sparkle.andymatuschak.org/">Sparkle</a>). You can read more about changes between versions it in the <a href="release_notes.html">release notes</a>.
 
+# Drag the plugin from the installation package to */Library/QuickLook* or to *~/Library/QuickLook* (you might have to create the QuickLook directory under your home directory if it's not there already) 
+# Restart Finder (or log out and back in)
+
 <p>Please report issues you experience to <a href="http://groups.google.com/group/imotifs">the iMotifs mailing list</a>.
 
 <h2>See it in action</h2>
