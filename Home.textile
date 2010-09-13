@@ -20,14 +20,15 @@ h3. Viewing and editing
 h3. Analysis tools
 * Find closest matching or reciprocally matching motif pairs between motif sets (distance metric from <a href="http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.0030007">Down et al, 2007</a>)
 * Present motif multiple alignments: you can move motifs, or load files containing offsets.
-* Calculate motif multiple alignments (the package <a href="http://www.derkholm.net/svn/repos/nmica-extra">nmica-extra</a> that does the alignment is integrated to the application)
-* Drag in sequence FASTA files to discover sequence motifs with NestedMICA (uses an integrated <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> motif finder for this)
+* Calculate motif multiple alignments
+* Drag in sequence FASTA files to discover sequence motifs with NestedMICA
 * Retrieve promoter / 3' UTR sequence from Ensembl (allows for keyword searching)
-* Retrieve ChIP-seq peak sequence from Ensembl (MACS/SWEMBL/FindPeaks formats supported)
+* Retrieve sequence features (GFF) and ChIP-seq peak sequences (<a href="http://www.ebi.ac.uk/~swilder/SWEMBL/">SWEMBL</a>/<a href="http://liulab.dfci.harvard.edu/MACS/00README.html">MACS</a>/<a href="http://www.bcgsc.ca/platform/bioinfo/software/findpeaks">FindPeaks</a>) from <a href="http://www.ensembl.org/">Ensembl</a>
 * Assign motif significance score threshold
 * Calculate motif overrepresentation in a positive versus a negative sequence set (ROC-AUC value)
 * It's multithreaded: you can keep working on motifs whilst multiple alignments or motif-motif matches are being computed.</li>
 
+iMotifs includes an integrated <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> (<a href="http://nar.oxfordjournals.org/cgi/content/full/33/5/1445">Down et al, 2005</a>) motif inference suite as well as a previously unpublished motif analysis package <a href="http://www.derkholm.net/svn/repos/nmica-extra/">nmica-extra</a>.
 
 h2. Download iMotifs
 
