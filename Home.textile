@@ -1,4 +1,4 @@
-<h1><img style="vertical-align: middle;" src="images/icon.png"/> iMotifs - sequence motif editor for the Mac</h1>
+<h1><img style="vertical-align: middle;" src="http://imotifs.pearcomp.com/images/icon.png"/> iMotifs - sequence motif editor for the Mac</h1>
 
 <hr style="border: 1px solid #e5e5e5; padding: 0px; margin:1px;"/>
 <hr style="border: 1px solid #e5e5e5; padding: 0px; margin:1px;"/>
