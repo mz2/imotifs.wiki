@@ -101,17 +101,17 @@ Below you'll find some screencast videos and screenshots of iMotifs. For more sc
 
 <a title="There's even a QuickLook plugin" href="http://cloud.github.com/downloads/mz2/imotifs/imotifs_quicklook.png"><img src="http://cloud.github.com/downloads/mz2/imotifs/imotifs_quicklook.png" width="130"/></a>
 
-h2. Getting Started with iMotifs
+h2(#getting_started). Getting Started with iMotifs
 
 See [[Getting Started]] for a beginner's guide to using iMotifs.
 
-h2. License
+h2(#license). License
 
 <p>
-iMotifs is licensed under the <a href="http://www.gnu.org/licenses/lgpl-3.0-standalone.html">GNU Lesser General Public License Version 3</a>.
+iMotifs is licensed under the <a href="http://www.gnu.org/licenses/lgpl-2.0-standalone.html">GNU Lesser General Public License Version 3</a>.
 </p>
 
-h2. Included libraries
+h2(#includes). Included libraries
 
 * <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> (<a href="http://nar.oxfordjournals.org/cgi/content/full/33/5/1445">Down et al, 2005</a>) motif inference. Note that the NestedMICA build currently included with iMotifs is <a href="http://www.derkholm.net/svn/repos/nmica/branches/mp4-13112008/">Matias Piipari's development branch</a>.  
 * a previously unpublished crossplatform (Java based) motif analysis package <a href="http://www.derkholm.net/svn/repos/nmica-extra/">nmica-extra</a> (includes motif alignment, sequence retrieval etc).
@@ -123,11 +123,11 @@ We'd also like to warmly thank the authors of the following libraries that are l
 * <a href="http://brandonwalkin.com/bwtoolkit/">BWToolkit</a>: transparent panels and UI widgets. 
 * Updates are served with <a href="http://drnic.github.com/choctop/">Choctop</a> and <a href="http://sparkle.andymatuschak.org/">Sparkle</a>
 
-<h2>Contribute</h2>
+h2(#contribute). Contribute
 
 Is your favourite feature missing? Your contributions to iMotifs are of course welcome! Here's instructions for getting iMotifs to compile to help you get started:  
 
-<h3>Compiling iMotifs</h3>
+h3(#compiling). Compiling iMotifs
 
 The project has been moved over to GitHub and there are no dependencies between different Xcode projects anymore. After installing the developer tools and cloning the iMotifs project repository you need to get a check out of the <a href="http://www.derkholm.net/svn/repos/nmica/branches/mp4-13112008/">NestedMICA</a> and <a href="http://www.derkholm.net/svn/repos/nmica-extra/">nmica-extra</a> packages, and download the external dependencies <a href="http://sparkle.andymatuschak.org/">Sparkle</a> and <a href="http://brandonwalkin.com/bwtoolkit/">BWToolkit</a>. Now you're ready to build the iMotifs project. In more detail:
 <ol>
