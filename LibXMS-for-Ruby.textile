@@ -1,0 +1,31 @@
+h2. Installation instructions
+
+1) Download http://cloud.github.com/downloads/mz2/imotifs/libxms-ruby-1.0.gem
+2) *sudo gem install libxms-ruby-1.0.gem*
+
+h3. Prerequisites
+
+* Ruby 1.8.x interpreter: http://www.ruby-lang.org/
+* RubyGems: http://docs.rubygems.org/
+* "REXML":http://www.germane-software.com/software/rexml/ . Easiest done with *sudo gem install rexml*
+
+h2. Brief description of the API
+
+The gem package is documented with RubyDocs and you can therefore read about each of the classes with the *ri* tool included with your Ruby interpreter. Briefly, the classes in the package at the time of the writing are as follows:
+* XMS::MotifSet: represents an ordered list of motifs with a neme.
+* XMS::Motif: a motif has a name and a weight matrix.
+* XMS::WeightMatrix contains an array of arrays with nucleotide weights. 
+
+The Ruby and Perl XMS API design is very analogous, so if you know one, you should be able to pick up the other easily. 
+
+h2. Example
+
+See "this snippet":http://gist.github.com/277344 for an example of how to use the package.
+
+
+h2. TODO
+
+* Add the concept of an 'alphabet' to the API
+* Include the support for RNA and protein
+* Include visualisation support
+* Include a better example script
