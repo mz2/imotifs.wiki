@@ -6,6 +6,8 @@ h1(#app). iMotifs - sequence motif editor for the Mac
 
 *iMotifs* is a powerful yet easy to use sequence motif viewer and editor for the Apple Mac computers (Leopard or later). iMotifs is a research tool for computational biologists that allows viewing, editing and analysing XMS formatted sequence motif set files (position weight matrices). 
 
+If you plan to use iMotifs in a published article, please .
+
 *Read the [[Getting Started with iMotifs]] guide for basic usage instructions.*
 
 <a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.5.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.5 from here.</a>
@@ -147,3 +149,10 @@ The project has been moved over to GitHub and there are no dependencies between 
 </ol>
 
 <p>If you have problems getting iMotifs to compile or run, or you want to post a patch, please <a href="http://groups.google.com/group/imotifs">email the iMotifs mailing list</a>.
+
+h2. Citing iMotifs
+
+*Matias Piipari , Thomas A. Down , Harpreet Saini , Anton Enright , and Tim J.P. Hubbard*
+iMotifs: an integrated sequence motif visualization and analysis environment. January 26, 2010, DOI 10.1093/bioinformatics/btq026.
+
+"Here's the citation in n bibtex.":http://bioinformatics.oxfordjournals.org/cgi/citmgr?type=bibtex&gca=bioinfo;btq026
