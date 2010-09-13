@@ -111,6 +111,13 @@ h2(#getting_started). Getting Started with iMotifs
 
 See [[Getting Started]] for a beginner's guide to using iMotifs.
 
+h2. Citing iMotifs
+
+*Matias Piipari , Thomas A. Down , Harpreet Saini , Anton Enright , and Tim J.P. Hubbard*
+iMotifs: an integrated sequence motif visualization and analysis environment. January 26, 2010, DOI 10.1093/bioinformatics/btq026.
+
+"Here's the citation in n bibtex.":http://bioinformatics.oxfordjournals.org/cgi/citmgr?type=bibtex&gca=bioinfo;btq026
+
 h2(#license). License
 
 <p>
@@ -149,10 +156,3 @@ The project has been moved over to GitHub and there are no dependencies between 
 </ol>
 
 <p>If you have problems getting iMotifs to compile or run, or you want to post a patch, please <a href="http://groups.google.com/group/imotifs">email the iMotifs mailing list</a>.
-
-h2. Citing iMotifs
-
-*Matias Piipari , Thomas A. Down , Harpreet Saini , Anton Enright , and Tim J.P. Hubbard*
-iMotifs: an integrated sequence motif visualization and analysis environment. January 26, 2010, DOI 10.1093/bioinformatics/btq026.
-
-"Here's the citation in n bibtex.":http://bioinformatics.oxfordjournals.org/cgi/citmgr?type=bibtex&gca=bioinfo;btq026
