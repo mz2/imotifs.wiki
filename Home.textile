@@ -54,7 +54,7 @@ This development build is regularly and automatically updated (using <a href="ht
 
 h2. Getting Started with iMotifs
 
-See [[Getting Started]] for a starter's guide to using iMotifs.
+See [[Getting Started]] for a beginner's guide to using iMotifs.
 
 h2. License
 
