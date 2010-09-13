@@ -1,1 +1,89 @@
-Welcome to the imotifs wiki!
+<h1><img style="vertical-align: middle;" src="images/icon.png"/> iMotifs - sequence motif editor for the Mac</h1>
+
+<hr style="border: 1px solid #e5e5e5; padding: 0px; margin:1px;"/>
+<hr style="border: 1px solid #e5e5e5; padding: 0px; margin:1px;"/>
+<p>
+<strong>iMotifs</strong> is a powerful yet easy to use sequence motif viewer and editor for the Apple Mac computers. 
+
+<p>iMotifs is a research tool for computational biologists that allows viewing, editing and analysing XMS formatted sequence motif set files (position weight matrices). Here's a list of the major features:
+</p>
+
+<h3>Viewing and editing</h3>
+<ul>
+<li>View sequence logos for motifs.</li>
+<li>Annotate motifs with freeform metadata (e.g. notes, TRANSFAC accessions, etc).</li>
+<li>Rename motifs easily either individually or in batch (add prefixes, suffixes)</li>
+<li>Add pseudocounts to motifs</li>
+<li>Reverse complement motifs</li>
+<li>PDF output</li>
+<li>Printing support</li>
+<li>Search by motif name or consensus sequence</li>
+<li><a href="http://www.apple.com/macosx/features/quicklook.html">QuickLook</a> plugin for viewing motif files with Finder and other QuickLook supporting applications (e.g. the <a href="http://cyberduck.ch/">Cyberduck</a> SFTP client)</li>
+<li>Drag &amp; Drop motifs between motif sets in iMotifs, or to Finder</li>
+</ul>
+
+<h3>Analysis tools</h3>
+<ul>
+<li>Find closest matching or reciprocally matching motif pairs between motif sets (distance metric from <a href="http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.0030007">Down et al, 2007</a>)</li>
+<li>Present motif multiple alignments: you can move motifs, or load files containing offsets.</li>
+<li>Calculate motif multiple alignments (the package <a href="http://www.derkholm.net/svn/repos/nmica-extra">nmica-extra</a> that does the alignment is integrated to the application)</li>
+<li>Drag in sequence FASTA files to discover sequence motifs with NestedMICA (uses an integrated <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> motif finder for this)</li>
+<li>It's multithreaded: you can keep working on motifs whilst multiple alignments or motif-motif matches are being computed.</li>
+</ul>
+
+
+<h2>Download iMotifs</h2>
+
+<p>
+<a href="iMotifs-0.1.7.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.1.7 from here.</a></p>
+
+<p><strong>Installation</strong>: double-click the downloaded package in Finder and drag to Applications.
+</p>
+
+<p><strong>Please note that iMotifs is still early in its development and therefore you WILL experience bugs and crashes.</strong> The only build made available for now is a regularly updated development release that gets automatic updates (using <a href="http://sparkle.andymatuschak.org/">Sparkle</a>). You can read more about changes between versions it in the <a href="release_notes.html">release notes</a>.</p>
+
+<p>Please report issues you experience to <a href="mailto:mp4@sanger.ac.uk">mp4@sanger.ac.uk</a>.
+
+<h2>See it in action</h2>
+
+<ul id="screenshot-list"><li>
+<a rel="lightbox" title="iMotifs showing three different motif sets, presenting TRANSFAC motifs along with annotations." href="http://imotifs.pearcomp.com/images/screenshots/screenshot-1.png"><img src="images/screenshots/screenshot-1-thumb.jpg"/></a>
+</li>
+<li><a rel="lightbox" title="You can mark motifs with colours." href="images/screenshots/screenshot-2.png"><img src="http://imotifs.pearcomp.com/ images/screenshots/screenshot-2-thumb.jpg"/></a></li>
+<li><a rel="lightbox" title="You can discover motifs with iMotifs with the integrated NestedMICA motif discovery tool." href="http://imotifs.pearcomp.com/ images/screenshots/screenshot-3.png"><img src="images/screenshots/screenshot-3-thumb.jpg"/></a></li>
+</ul>
+
+<br style="height:10px"/>
+<hr/>
+<br style="height:10px"/>
+
+<h2>License</h2>
+
+<p>
+iMotifs is licensed under the <a href="http://www.gnu.org/licenses/lgpl-3.0-standalone.html">GNU Lesser General Public License Version 3</a>.  
+</p>
+
+<h2>Contribute</h2>
+
+<p>Is your favourite feature missing? Your contributions to iMotifs are of course welcome! Here's instructions for getting iMotifs to compile to help you get started:  
+</p>
+
+<h3>Compiling iMotifs</h3>
+<ol>
+<li>Install <a href="http://developer.apple.com/technology/xcode.html">Xcode</a>. You'll need OS X 10.5 and Xcode 3.1 (or later).</li> 
+<li>Open up the Terminal app</li>
+<li>Check out libxms:<br/><pre>svn checkout http://www.derkholm.net/svn/repos/xmscocoa/trunk libxms</pre></li>
+<li>Check out iMotifs:<pre>svn checkout http://www.derkholm.net/svn/repos/imotifs/trunk imotifs</pre></li>
+<li>Install <a href="http://sparkle.andymatuschak.org/">the Sparkle framework</a> at /Library/Frameworks/Sparkle.framework.
+<li>Open iMotifs in Xcode: <pre>open imotifs/iMotifs.xcodeproj</pre></li>
+<li>Press the Build button.</li>
+</ol>
+
+<p>If you have problems getting iMotifs to compile or run, or you want to post a patch, please <a href="#contact">contact the author</a>.</p>
+
+<h2>Contact the author</h2>
+
+<a name="#contact"></a>
+<p>iMotifs is developed by a lonesome computational biology graduate student <a href="matias@piipari.net">Matias Piipari</a>, currently based at the <a href="http://www.sanger.ac.uk">Wellcome Trust Sanger Institute</a>. I'm happy to answer your questions and receive feedback about iMotifs <a href="mailto:matias@piipari.net">by email</a>.</p>
+
+<p>You can also <a href="http://www.twitter.com/mz2">follow me on Twitter</a> if you're really keen to find out about what might be going on with iMotifs.</p>
