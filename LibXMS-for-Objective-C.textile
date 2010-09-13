@@ -6,4 +6,4 @@ h2. Obtaining libxms
 
 # <pre>git clone git@github.com:mz2/imotifs.git</pre>
 
-The folder <pre>libxms</pre> contains the source code for the library. The folder also contains an Xcode libxms.xcodeproj which you can use to build a framework bundle.
+The folder *libxms* contains the source code for the library. The folder also contains an Xcode libxms.xcodeproj which you can use to build a framework bundle.
