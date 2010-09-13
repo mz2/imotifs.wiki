@@ -1,4 +1,6 @@
-h1. iMotifs - sequence motif editor for the Mac
+This repository contains a nucleotide and protein sequence motif viewing and analysis environment <a href="#app">iMotifs</a> and <a href="#libxms">programming libraries</a> for several popular programming languages used in bioinformatics.
+
+h1(#app). iMotifs - sequence motif editor for the Mac
 
 <img src="http://cloud.github.com/downloads/mz2/imotifs/imotifs-screenshot.png" width="460"/>
 
@@ -8,7 +10,7 @@ h1. iMotifs - sequence motif editor for the Mac
 
 *Installation*: double-click the downloaded DMG package in Finder and drag to Applications.
 
-h2. LibXMS
+h2(#libxms). LibXMS
 
 We provide an API for dealing with XMS formatted motif data with [[Perl]],[[Ruby]] and [[R]] languages for input and output of and visualisation of sequence logos of motifs. Java support for XMS is available as part of the <a href="http://www.biojava.org">Biojava</a> library.
 
