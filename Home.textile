@@ -4,8 +4,6 @@ h1. iMotifs - sequence motif editor for the Mac
 
 *iMotifs* is a powerful yet easy to use sequence motif viewer and editor for the Apple Mac computers. iMotifs is a research tool for computational biologists that allows viewing, editing and analysing XMS formatted sequence motif set files (position weight matrices). Read the [[Getting Started]] guide for basic instructions.
 
-*Here's a list of the major features:*
-
 h3. Viewing and editing
 
 * View sequence logos for motifs.
