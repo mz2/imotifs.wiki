@@ -18,6 +18,9 @@ Each of the libraries includes basic installation instructions, information abou
 * LibXMS for [[Perl]]
 * LibXMS for [[Ruby]]
 * LibXMS for [[R]]
+* [[LibXMS for Objective-C]].
+
+Java support for reading and writing XMS formatted sequence motif files is available as part of <a href="http://biojava.org">BioJava</a>.
 
 h2. iMotifs features
 
