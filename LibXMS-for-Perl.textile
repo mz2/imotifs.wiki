@@ -1,0 +1,141 @@
+This page documents the Perl XMS libraries used in iMotifs. 
+Please read "perl toot":http://search.cpan.org/~dapm/perl-5.10.1/pod/perltoot.pod for a quick overview of the basic syntax of object oriented Perl, data structures and other features of Perl Modules.
+
+<h3>Motif Matrix</h3>
+A transcription factor binding motif can be represented by a matrix as shown below:
+<pre>>motif1
+0.4375  0.375   0.1875  0.0     
+0.875   0.0     0.0     0.125   
+0.0     0.0     0.0     1.0     
+0.0     0.0     0.0625  0.9375  
+0.1875  0.0     0.5     0.3125  
+0.0     1.0     0.0     0.0     
+0.25    0.125   0.4375  0.1875  
+0.0625  0.25    0.125   0.5625  
+0.375   0.5     0.0     0.125   
+0.75    0.1875  0.0     0.0625  
+0.0     0.5     0.0625  0.4375  
+0.125   0.375   0.0     0.5     </pre>
+<p align="justify">The first line is the motif name. The four columns correspond to A, C, G and T respectively. Each row corresponds to the position in the motif. The value corresponds to the occurence frequency of a nucleotide at a given position. Based on these frequencies, the consensus motif will be AATTGCGTCACT.
+The above motif matrix can also be represented in XML-based (.xms) format, which is the output format of NestedMICA implemented in iMotifs.</p>
+
+<h3>About XMS</h3>
+<p align="justify">XMS format is based on Extensible Markup Language (XML), which is used to structure, store and transport the data. It consists of a class of data objects called XMS documents. The XMS document contains one or more elements, which are delimited by start and end tags. Each element has a type, name and attribute specification. Each attribute specification has a name and a value. 
+For example, the above motif matrix can be represented in XMS format as shown below. A motif element consists of a **&lt;motif&gt;** start tag, followed by name of the motif within **&lt;name&gt;** tags. The **&lt;weightmatrix&gt;** tag defines all the positions of the motif matrix by **&lt;column&gt;** tags and the frequencies of A, C, G and T nucleotides by **&lt;weight&gt;** tags. The **&lt;weightmatrix&gt;** elements has attributes alphabet and columns. The **alphabet** specifies if the matrix is DNA or protein and **columns** specifies the length of the binding motif. The **&lt;weight&gt;** tags have an attribute symbol which can have values adenine, cytosine, guanine and thymine. Further, each motif has an associated threshold value (specified by **&lt;threshold&gt;** tags) and properties (specified by **&lt;prop&gt;** tag). The **&lt;prop&gt;** has attributes **key** (the species) and the corresponding **value** (human in this case). </p>
+<pre><code class="xml"><motifset>
+<motif>
+  <name>file1</name>
+   <weightmatrix alphabet="DNA" columns="12">
+      <column pos="0">
+         <weight symbol="adenine">0.4375</weight>
+         <weight symbol="cytosine">0.375</weight>
+         <weight symbol="guanine">0.1875</weight>
+         <weight symbol="thymine">0.0</weight></column>
+      <column pos="1">
+         <weight symbol="adenine">0.875</weight>
+         <weight symbol="cytosine">0.0</weight>
+         <weight symbol="guanine">0.0</weight>
+         <weight symbol="thymine">0.125</weight></column>
+      <column pos="2">
+         <weight symbol="adenine">0.0</weight>
+         <weight symbol="cytosine">0.0</weight>
+         <weight symbol="guanine">0.0</weight>
+         <weight symbol="thymine">1.0</weight></column>
+      <column pos="3">
+         <weight symbol="adenine">0.0</weight>
+         <weight symbol="cytosine">0.0</weight>
+         <weight symbol="guanine">0.0625</weight>
+         <weight symbol="thymine">0.9375</weight></column>
+      <column pos="4">
+         <weight symbol="adenine">0.1875</weight>
+         <weight symbol="cytosine">0.0</weight>
+         <weight symbol="guanine">0.5</weight>
+         <weight symbol="thymine">0.3125</weight></column>
+      <column pos="5">
+         <weight symbol="adenine">0.0</weight>
+         <weight symbol="cytosine">1.0</weight>
+         <weight symbol="guanine">0.0</weight>
+         <weight symbol="thymine">0.0</weight></column>
+      <column pos="6">
+         <weight symbol="adenine">0.25</weight>
+         <weight symbol="cytosine">0.125</weight>
+         <weight symbol="guanine">0.4375</weight>
+         <weight symbol="thymine">0.1875</weight></column>
+      <column pos="7">
+         <weight symbol="adenine">0.0625</weight>
+         <weight symbol="cytosine">0.25</weight>
+         <weight symbol="guanine">0.125</weight>
+         <weight symbol="thymine">0.5625</weight></column>
+      <column pos="8">
+         <weight symbol="adenine">0.375</weight>
+         <weight symbol="cytosine">0.5</weight>
+         <weight symbol="guanine">0.0</weight>
+         <weight symbol="thymine">0.125</weight></column>
+      <column pos="9">
+         <weight symbol="adenine">0.75</weight>
+         <weight symbol="cytosine">0.1875</weight>
+         <weight symbol="guanine">0.0</weight>
+         <weight symbol="thymine">0.0625</weight></column>
+      <column pos="10">
+         <weight symbol="adenine">0.0</weight>
+         <weight symbol="cytosine">0.5</weight>
+         <weight symbol="guanine">0.0625</weight>
+         <weight symbol="thymine">0.4375</weight></column>
+      <column pos="11">
+         <weight symbol="adenine">0.125</weight>
+         <weight symbol="cytosine">0.375</weight>
+         <weight symbol="guanine">0.0</weight>
+         <weight symbol="thymine">0.5</weight></column></weightmatrix>
+   <threshold>0</threshold>
+   <prop>
+      <key>species</key>
+      <value>human</value></prop></motif></motifset>
+</code></pre>
+<h3>Perl XMS Libraries</h3>
+iMotifs contains XMS perl modules for converting the motif matrices to XMS and String formats and vice-versa.
+Perl Module in iMotifs implements XMS class and the objects defined by XMS class include:
+
+<>* **MotifSet** with methods for interconversion between motif matrices and XMS and String formats. For a given motif matrix, it uses the **toXML()** method to create a **&lt;motifset&gt;** element containing **&lt;motif&gt;** and **&lt;weightmatrix&gt;** elements and their associated **attributes**. Inversely, for a given xms file, it uses the **toString()** method to write it into a string format. It depends on "XMS::Motif":http://search.cpan.org/~harpreet/XMS-MotifSet/lib/XMS/Motif.pm and "XMS::WeightMatrix":http://search.cpan.org/~harpreet/XMS-MotifSet/lib/XMS/WeightMatrix.pm to create **&lt;motif&gt;** and **&lt;weightmatrix&gt;** elements respectively. It also uses other Perl modules  such as "XML::DOM":http://search.cpan.org/~tjmather/XML-DOM-1.44/lib/XML/DOM.pm,  "XML::Writer":http://search.cpan.org/~josephw/XML-Writer-0.606/Writer.pm and "IO:File":http://search.cpan.org/~gbarr/IO-1.25/lib/IO/File.pm.
+
+<>* **Motif** with methods for interconversion between motif matrices and XMS and String formats and drawing sequence logos. For a given motif matrix, it uses the **toXML()** method to create **&lt;motif&gt;** elements containing **&lt;weightmatrix&gt;** elements and their associated attributes. It also uses the **toString()** method to convert xms file to a string format. It depends on "XMS::WeightMatrix":http://search.cpan.org/~harpreet/XMS-MotifSet/lib/XMS/WeightMatrix.pm, "XML::Writer":http://search.cpan.org/~josephw/XML-Writer-0.606/Writer.pm, "XML::Writer::String":http://search.cpan.org/~soliver/XML-Writer-String-0.1/String.pm and "IO:File":http://search.cpan.org/~gbarr/IO-1.25/lib/IO/File.pm modules. In order to draw sequences logos, it uses the "TFBS":http://tfbs.genereg.net/  Perl modules, **TFBS::Matrix::ICM** and **TFBS::Matrix::PFM**,  using the **draw_logo()** method.
+
+<>* **WeightMatrix** with methods for interconversion between motif matrices and XMS and String formats. It also contain methods for obtaining and setting new weights for nucleotides.  It uses the toXML() method to create **&lt;weightmatrix&gt;** elements. It depends on "XML::Writer":http://search.cpan.org/~josephw/XML-Writer-0.606/Writer.pm, "XML::Writer::String":http://search.cpan.org/~soliver/XML-Writer-String-0.1/String.pm, "XML::Reader":http://search.cpan.org/~keichner/XML-Reader-0.29/lib/XML/Reader.pm and "IO:File":http://search.cpan.org/~gbarr/IO-1.25/lib/IO/File.pm modules. It uses the method **weightForSymbol()** to obtain weights/positional frequencies of a nucleotide for a given position. The method, **setWeightForSymbol()** is used to set new values of weights of a nucleotide at a given position.
+
+<h3>Download</h3>
+<p align="justify">
+The current release of Perl XMS library ("**XMS-MotifSet.tar.gz**":http://cloud.github.com/downloads/mz2/imotifs/XMS-MotifSet.tar.gz) can be downloaded from the iMotifs "download page":http://github.com/mz2/imotifs/downloads. It can also be downloaded from the "CPAN":http://search.cpan.org/~harpreet/XMS-MotifSet/. Further, the user need to install the "TFBS":http://tfbs.genereg.net Perl module. You need to have **Perl 5.6.1 or later**, **bioperl 1.0 or newer**, **PDL1.1 or later** and **GD1.3 or later** for running TFBS. </p>
+
+<h3>Installation</h3>
+The modules can be installed straightforwardly as:
+<br>
+$ tar xvfz XMS-MotifSet.tar.gz
+$ cd XMS-MotifSet
+$ perl Makefile.PL
+$ make
+$ make test
+$ make install 
+<br>
+If you are not a root user, then you can tell to use your Perl installation directories instead of the defaults as
+<br>
+$ perl Makefile.PL --prefix=/home/USERNAME/DIRECTORYNAME
+<br>The rest commands are as usual.
+<br>The modules can also be installed from CPAN by simply typing **perl -MCPAN -e 'install XMS::MotifSet'**. The "CPAN.pm":http://search.cpan.org/~andk/CPAN-1.9402/lib/CPAN.pm documentation has more complete instructions for installing Perl modules from the CPAN.
+
+<h3>Dependencies</h3>
+You require following modules in your path:
+<br>
+XML::Writer
+XML::Writer::String
+XML::Reader
+XML::DOM
+IO::File
+TFBS::Matrix::ICM
+TFBS::Matrix::PFM
+
+
+<p align="justify"><h3>Examples</h3></p>
+Here are two sample scripts that uses the Perl XML modules to convert the motif matrix to XMS file and vice versa.
+* convert2XMS.pl: Copy this "script":http://cloud.github.com/downloads/mz2/imotifs/convert2XMS.pl and "motif.matrix":http://cloud.github.com/downloads/mz2/imotifs/motif.matrix file from the imotifs download page. The motif.matrix file contains the matrices of CEBPdelta and NF-kappaB motifs. Run the script as **perl convert2XMS.pl motif.matrix**. The script will "output":http://cloud.github.com/downloads/mz2/imotifs/output.xms the matrix in XMS format and produce png images of sequences logos of CEBPdelta and NF-kappa motifs as shown below:
+!http://cloud.github.com/downloads/mz2/imotifs/CEBPdelta.png!
+!http://cloud.github.com/downloads/mz2/imotifs/NF-kappaB.png!
+* convert2String.pl: Copy this "script":http://cloud.github.com/downloads/mz2/imotifs/convert2String.pl and "motif.xms":http://cloud.github.com/downloads/mz2/imotifs/motif.xms file and run the script as **perl convert2String.pl motif.xms**. The script will simply output the xms file as a "string":http://cloud.github.com/downloads/mz2/imotifs/motif.string.
