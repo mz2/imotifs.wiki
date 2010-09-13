@@ -1,26 +1,19 @@
-<h1><img style="vertical-align: middle;" src="http://imotifs.pearcomp.com/images/icon.png"/> iMotifs - sequence motif editor for the Mac</h1>
+h1. iMotifs - sequence motif editor for the Mac
 
-<hr style="border: 1px solid #e5e5e5; padding: 0px; margin:1px;"/>
-<hr style="border: 1px solid #e5e5e5; padding: 0px; margin:1px;"/>
-<p>
-<strong>iMotifs</strong> is a powerful yet easy to use sequence motif viewer and editor for the Apple Mac computers. 
+*iMotifs* is a powerful yet easy to use sequence motif viewer and editor for the Apple Mac computers. iMotifs is a research tool for computational biologists that allows viewing, editing and analysing XMS formatted sequence motif set files (position weight matrices). 
 
-<p>iMotifs is a research tool for computational biologists that allows viewing, editing and analysing XMS formatted sequence motif set files (position weight matrices). Here's a list of the major features:
-</p>
-
-<h3>Viewing and editing</h3>
-<ul>
-<li>View sequence logos for motifs.</li>
-<li>Annotate motifs with freeform metadata (e.g. notes, TRANSFAC accessions, etc).</li>
-<li>Rename motifs easily either individually or in batch (add prefixes, suffixes)</li>
-<li>Add pseudocounts to motifs</li>
-<li>Reverse complement motifs</li>
-<li>PDF output</li>
-<li>Printing support</li>
-<li>Search by motif name or consensus sequence</li>
-<li><a href="http://www.apple.com/macosx/features/quicklook.html">QuickLook</a> plugin for viewing motif files with Finder and other QuickLook supporting applications (e.g. the <a href="http://cyberduck.ch/">Cyberduck</a> SFTP client)</li>
-<li>Drag &amp; Drop motifs between motif sets in iMotifs, or to Finder</li>
-</ul>
+Here's a list of the major features:
+* Viewing and editing
+** View sequence logos for motifs.
+** Annotate motifs with freeform metadata (e.g. notes, TRANSFAC accessions, etc).
+** Rename motifs easily either individually or in batch (add prefixes, suffixes)
+** Add pseudocounts to motifs
+** Reverse complement motifs
+** PDF output
+** Printing support
+** Search by motif name or consensus sequence
+** <a href="http://www.apple.com/macosx/features/quicklook.html">QuickLook</a> plugin for viewing motif files with Finder and other QuickLook supporting applications (e.g. the <a href="http://cyberduck.ch/">Cyberduck</a> SFTP client)
+** Drag &amp; Drop motifs between motif sets in iMotifs, or to Finder</li>
 
 <h3>Analysis tools</h3>
 <ul>
