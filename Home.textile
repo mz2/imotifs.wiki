@@ -114,7 +114,7 @@ h2. Included libraries
 * <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> (<a href="http://nar.oxfordjournals.org/cgi/content/full/33/5/1445">Down et al, 2005</a>) motif inference. Note that the NestedMICA build currently included with iMotifs is <a href="http://www.derkholm.net/svn/repos/nmica/branches/mp4-13112008/">Matias Piipari's development branch</a>.  
 * a previously unpublished crossplatform (Java based) motif analysis package <a href="http://www.derkholm.net/svn/repos/nmica-extra/">nmica-extra</a> (includes motif alignment, sequence retrieval etc).
 
-We'd also like to warmly thank the authors of the following libraries that are linked to and packaged with iMotifs:
+*We'd also like to warmly thank the authors of the following libraries that are linked to and packaged with iMotifs:*
 
 * <a href="http://www.bioinformatics.org/biococoa/">BioCocoa</a>: sequence file parsing
 * <a href="http://github.com/aptiva/activerecord">ActiveRecord</a>: SQL database connectivity
