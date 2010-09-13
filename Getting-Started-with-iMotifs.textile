@@ -1,0 +1,134 @@
+h1. Table of contents
+
+h2. Visualising and editing
+
+# <a href="#open_motif_files">Opening files</a>
+# <a href="#quick_preview">Quick preview</a>
+# <a href="#view_motifs">Viewing and navigating motifs</a>
+# <a href="#edit_motifs">Editing motifs</a>
+# <a href="#motif_comparison">Comparing motifs</a>
+# <a href="#annotations">Annotations</a>
+
+h2. Analysis 
+
+# <a href="#motif_inference">Motif inference</a>
+# <a href="#retrieve_sequences">Retrieving sequences</a>
+# <a href="#assign_score_cutoff">Assigning a bit score threshold for motifs</a>
+# <a href="#motif_scanning">Motif hit scoring in sequences ('motif scanning')</a>
+# <a href="#motif_overrep">Motif overrepresentation scoring</a>
+# <a href="#view_sequences">Viewing sequence features</a>
+
+<hr/>
+<br/>
+
+h2(#open_motif_files). Opening files
+
+You can open motif set files by dragging them to the iMotifs Dock icon or by choosing *File -> Open*. A list of recently opened files is also stored.
+
+!http://cloud.github.com/downloads/mz2/imotifs/recent_documents.png!
+
+iMotifs uses an XML-based format called XMS for representing sequence motifs. The iMotifs installation package contains an example motif set XMS file to demonstrate the use of the motif viewer. Try opening this example file by launching iMotifs and then double-clicking on the motif set file. Opening iMotifs for the first time associates it with XMS files which makes double-clicking automatically open the file in iMotifs.
+
+The motif file format used in the "TRANSFAC database":http://www.gene-regulation.com/pub/databases.html is also supported for import and export !http://cloud.github.com/downloads/mz2/imotifs/transfac_import.png!. 
+
+Please contact the <a href="mailto:matias.piipari@gmail.com">authors</a> or <a href="mailto:imotifs@googlegroups.com">the mailing list</a> if you require additional import or export filters.
+
+h2(#quick_preview). Quick preview
+
+You can preview XMS formatted files with the iMotifs <a href="http://www.apple.com/macosx/what-is-macosx/quick-look.html">QuickLook</a> plugin without opening the actual viewer application. Press the *spacebar* in Finder to open the preview (thumbnails are shown automatically).
+
+<img src="http://cloud.github.com/downloads/mz2/imotifs/imotifs_quicklook.png" width="450"/>
+
+h2(#view_motifs). Viewing and navigating motif sets
+
+The motif set dialog is the most central component of iMotifs. It is used for viewing and searching motifs. A sequence logo and the motif name is shown for each motif. There is also a search box in the upper right corner that allows for searching motifs either by motif name or an IUPAC consensus string (press *Cmd+F* to activate search field).
+
+<img src="http://cloud.github.com/downloads/mz2/imotifs/imotifs-screenshot.png" width="450"/>
+
+The height and width of the motif sets is configurable. 
+*Cmd+Left* and *Cmd+Right* key scale the motif width up and down, respectively.  
+*Cmd+Up* and *Cmd+Down* scale the motif height up and down, respectively.
+
+Motif formatting can be changed from the *Format* menu.
+* Format -> Color* for setting a background colour to selected motifs. This is useful for example if you wish to highlight a subselection of the filtered motifs in the context of all motifs in the set.
+* You can also present the *motif length*, *bit score threshold* and *information content* 
+
+Motif sets can be printed (*File -> Print...*) and exported to PDF (*File -> Export to PDF*).
+
+h2(#edit_motifs). Editing motifs
+
+iMotifs includes a number of common motif set manipulation operations. All of them act on a selection of motifs. You can toggle a motif as selected or unselected with *Cmd+Click*. *[* and *]* keys move the selected motifs left and right, respectively, by one column. 
+
+You can *drag and drop* motifs between sets by dragging from the motif name column of one of the selected motifs (*Cmd+N* opens a new motif set that you can drag motifs to).
+
+* You can reverse complement a motif with *Edit -> Reverse complement* (keyboard shortcut: */*)
+* Pseudocounts can be added to motif columns with *Edit -> Add pseudocounts...* (keyboard shortcut: *E*) You should add pseudocounts to motifs which have absolute 1 or 0 weights, which can produce artificially tight score distributions. 
+* Motif names can be manipulated in batch. This can be done with *Edit -> Add prefix to names* or *Edit -> Add suffix to names*. If you want to make a comparison of two motif sets, it might be useful to first add a prefix to names of motifs from each set, so as to not confuse .
+
+h2(#annotations). Annotations
+
+The XMS motif set format allows for storing free-form annotations alongside the motifs and iMotifs can be used for viewing and editing these annotations. When no motif is selected, the annotation drawer presents the annotations for the whole motif set. Annotations can be used to track properties such as the species, experimental source, publication references or any other data that is of use for the user in the context of the motifs. Importantly the all the Java, Objective-C, Perl and Ruby APIs for handling the XMS motif file format retain any annotations associated with motifs when saving motif files. This means that annotations can be tracked all the way through different analysis stages of a project with tools built on these APIs (for example the <a href="assign_cutoff_score">bit score significance cutoff determination</a> tool preserves the annotations of the input motif set in its output motif set). 
+
+* Press *Cmd+D* for viewing the annotations drawer. 
+* Press the *+* button to add a new annotation key and the *-* button to remove one.
+
+Annotations get saved when you save the file, and also are included with the motif if you drag it other motif sets.
+
+h2(#motif_comparison). Motif comparison
+
+Closest motif pairs are retrieved with *Analyse -> Best hits with motifs...* and reciprocal matches which require closest pairing in either matching direction (from set A -> B and B -> A) with *Analyse -> Best reciprocal hits with motifs...*.
+
+<img src="http://cloud.github.com/downloads/mz2/imotifs/motif_comparisons.png" height="250"/>
+
+The screenshot above is the result of a PDF export (*File -> Save PDF...*) of a comparison between selected S. cerevisiae and S. pombe regulatory transcription factor binding motifs.
+
+h2(#retrieve_sequences). Retrieving sequences from Ensembl
+
+iMotifs can retrieve genomic sequence directly from the <a href="http://www.ensembl.org">Ensembl</a> database. This is useful for studies where a set of gene names or identifiers are available for a group of genes (e.g. up regulated genes) and the user wants to enquire if there are common regulatory motifs shared by the core promoters (or for example miRNA seeds in 5' UTRs) using a motif inference algorithm such as <a href="#motif_inference">NestedMICA which is included in iMotifs</a>.
+
+<img src="http://cloud.github.com/downloads/mz2/imotifs/ensembl_seq_retrieval.png" width="300"/>
+
+* Sequence centered on the 5' or 3' UTR sequence can be fetched using *Analyse -> Retrieve sequence close to genes from Ensembl...* 
+* ChIP-sequencing peak regions can be fetched with *Analyse -> Retrieve sequence features from Ensembl...*. The retrieval tool ranks the peaks according to the score or significance value in the (<a href="http://www.ebi.ac.uk/~swilder/SWEMBL/">SWEMBL</a> / <a href="http://liulab.dfci.harvard.edu/MACS/00README.html">MACS</a> / <a href="http://www.bcgsc.ca/platform/bioinfo/software/findpeaks">FindPeaks</a> formats supported)
+
+<img src="http://cloud.github.com/downloads/mz2/imotifs/nmica_seq_feat.png" width="300"/>
+
+The sequences can be pre-processed by repeat-masking and excluding translated sequence for motif inference tasks. They can then be passed on directly for example to the <a href="#motif_inference">motif inference</a> task.
+
+*WARNING!* You must not have firewall rules that stop the MySQL ports from being connected to. If no Internet connection is present or the ports are not available, the application will wait for a long time for a connection to be made before failing.
+
+h2(#motif_inference). Motif inference
+
+The "NestedMICA motif discovery algorithm":http://www.ncbi.nlm.nih.gov/pubmed/15760844 can be used to infer sequence motifs. You can access the motif discovery tool from the manu at *Analyse -> Discover Motifs From Sequences*. *NOTE! From version 0.2.5 onwards dragging a sequence file to the Dock icon does not open the NestedMICA motif inference configuration dialog but instead opens the file in the sequence view.*
+
+<img src="http://cloud.github.com/downloads/mz2/imotifs/nmica_motif_inference.png" width="300" />
+
+Sequence motif inference with NestedMICA requires a separate background model estimation step. The background model can be estimated using either *Analyse -> Estimate Backgroud Model...* or directly from the input sequences as a pre-processing step.
+
+<img src="http://cloud.github.com/downloads/mz2/imotifs/nmica_background_estimation.png" width="300"/>
+
+h2(#assign_score_cutoff). Assigning a bit score threshold for motifs
+
+Before scanning promoter sequences of interest with sequence motifs, you should estimate a significance threshold for the scanning scores. In iMotifs this can be done with an implementation of the bit score cutoff determination method described in <a href="http://www.ploscompbiol.org/article/info:doi%2F10.1371%2Fjournal.pcbi.0030007">Down et al, 2007</a> using *Analyse -> Determine score cutoff for motif set*. 
+
+!http://cloud.github.com/downloads/mz2/imotifs/nmcutoff.png!
+
+In short the score threshold is determined as follows: score distribution of motif hits along sequence are divided to bins (1 bit sized by default) and the distribution of random sequence words weighted by their likelihood given the sequence background model are compared against the distribution of observed motif hits. The score threshold is set at the beginning point of the first score bin where the ratio of hits in the expected and observed motif hit distributions is above the specified significance threshold (0.05 by default). The default threshold value (-1 by default) is assigned to those motifs where this criterion is never met.
+
+h2(#motif_overrep). Motif overrepresentation scoring
+
+You can score two sets of sequences, a positive and a negative set, with the same set of motifs to determine the overrepresentation of the motif in one sequence set versus the other. This could be for example a set of cis-regulatory sequences from an upregulated set of genes versus a neutral sequence set (which one can retrieve from Ensembl <a href="#retrieve_sequences">as described above</a>). Scoring is done by shuffling the negative sequence set's sequences and comparing the observed maximum score of the motif with the sequences against randomly shuffled versions of the negative sequences. The maximum score is used to classify sequences to the positive or the negative sets and a <a href="http://en.wikipedia.org/wiki/Receiver_operating_characteristic">ROC-AUC</a> metric (second last column of the output) reported as the predictive value of high-scoring hits of the motifs in classifying the positive against the negative sequences (intuition being that when ranked by maximum score, the positive sequences should be the top-scoring). An empirical p-value based on the distribution of maximum scores with the shuffled sequences versus the observed maximum score of the motif is also reported (the last column of the output).
+
+!http://cloud.github.com/downloads/mz2/imotifs/nmrocauc.png!
+
+This method importantly is neutral for the nucleotide composition of the positive and negative sequence sets (shuffling keeps the sequence composition unchanged).
+
+h2(#view_sequences). Viewing sequence features
+
+Sequence features such as motif hits can be viewed in a basic sequence view. This is done by either A) opening the sequence FASTA file and any number of sequence feature GFF files in iMotifs and choosing *Analyse -> Annotate sequences with features...* or B) *Analyse -> Scan motifs with sequences* which will automatically open the input sequence file annotated with the motif hits after the task completes.
+   
+<img src="http://cloud.github.com/downloads/mz2/imotifs/sequence_hit.png" width="500" />
+
+An example of the motif scanning dialog is shown below:
+
+!http://cloud.github.com/downloads/mz2/imotifs/scan-dialog.png!
