@@ -8,7 +8,7 @@ h1(#app). iMotifs - sequence motif editor for the Mac
 
 *Read the [[Getting Started with iMotifs]] guide for basic usage instructions.*
 
-How to cite iMotifs?
+h2. How to cite iMotifs?
 
 *Matias Piipari , Thomas A. Down , Harpreet Saini , Anton Enright , and Tim J.P. Hubbard* "iMotifs: an integrated sequence motif visualization and analysis environment":http://bioinformatics.oxfordjournals.org/cgi/content/abstract/btq026v1 Bioinformatics Advance Access published on January 26, 2010, DOI 10.1093/bioinformatics/btq026.
 
