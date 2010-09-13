@@ -1,0 +1,15 @@
+h2. Installation instructions
+
+<pre>R CMD INSTALL http://cloud.github.com/downloads/mz2/imotifs/libxms-R.tar.gz</pre>
+
+h2. Usage instructions
+
+<pre>
+library(xms)
+motifs <- parse_xms("example.xms")
+plot.seqlogo(motifs[ [ 1 ] ]) #plots the first motif in the set
+</pre>
+
+h2. Dependencies
+* "R":http://www.r-project.org/
+* "xmlTreeParse":http://www.rforge.net/doc/packages/FastXML/xmlTreeParse.html (install.packages("xmlTreeParse")
