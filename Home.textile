@@ -23,9 +23,9 @@ Each of the libraries includes basic installation instructions, information abou
 * [[LibXMS for R]]
 * [[LibXMS for Objective-C]].
 
-h2. Citing iMotifs / libxms
+h2. How to cite iMotifs or libxms
 
-If you plan to use iMotifs in a published article, please include a citation to the iMotifs paper in Bioinformatics.
+If you plan to use iMotifs or libxms in a published article, please include a citation to the iMotifs paper in Bioinformatics.
 
 *Matias Piipari , Thomas A. Down , Harpreet Saini , Anton Enright , and Tim J.P. Hubbard*
 iMotifs: an integrated sequence motif visualization and analysis environment. January 26, 2010, DOI 10.1093/bioinformatics/btq026.
