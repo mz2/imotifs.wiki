@@ -12,11 +12,11 @@ h1(#app). iMotifs - sequence motif editor for the Mac
 
 h2(#libxms). LibXMS
 
-We provide an API for dealing with XMS formatted motif data with [[Perl]],[[Ruby]] and [[R]] languages for input and output of and visualisation of sequence logos of motifs. Java support for XMS is available as part of the <a href="http://www.biojava.org">Biojava</a> library.
+We provide an API for dealing with XMS formatted motif data with Perl]],Ruby and R languages for input and output of and visualisation of sequence logos of motifs. Java support for XMS is available as part of the <a href="http://www.biojava.org">Biojava</a> library.
 
 Each of the libraries includes basic installation instructions, information about dependencies and a usage example.
 * LibXMS for [[Perl]]
-* LibXMS for [[Ruby]]
+* [[LibXMS for Ruby]]
 * [[LibXMS for R]]
 * [[LibXMS for Objective-C]].
 
