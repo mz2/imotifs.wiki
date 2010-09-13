@@ -1,4 +1,3 @@
-
 <h1><img style="vertical-align: middle;" src="images/icon.png"/> iMotifs - sequence motif editor for the Mac</h1>
 
 <hr style="border: 1px solid #e5e5e5; padding: 0px; margin:1px;"/>
@@ -70,12 +69,14 @@ iMotifs is licensed under the <a href="http://www.gnu.org/licenses/lgpl-3.0-stan
 </p>
 
 <h3>Compiling iMotifs</h3>
+
+Compiling iMotifs just got a bit easier: the project has been moved over to GitHub and there are no dependencies between different Xcode projects anymore. All you need to do in addition to installing the developer tools and checking out the iMotifs project is to get <a href="http://sparkle.andymatuschak.org/">Sparkle</a> and <a href="http://brandonwalkin.com/bwtoolkit/">BWToolkit</a>, and then download and build the iMotifs project. In more detail:
 <ol>
 <li>Install <a href="http://developer.apple.com/technology/xcode.html">Xcode</a>. You'll need OS X 10.5 and Xcode 3.1 (or later).</li> 
 <li>Open up the Terminal app</li>
-<li>Check out libxms:<br/><pre>svn checkout http://www.derkholm.net/svn/repos/xmscocoa/trunk libxms</pre></li>
-<li>Check out iMotifs:<pre>svn checkout http://www.derkholm.net/svn/repos/imotifs/trunk imotifs</pre></li>
-<li>Install <a href="http://sparkle.andymatuschak.org/">the Sparkle framework</a> at /Library/Frameworks/Sparkle.framework.
+<li>Check out iMotifs:<pre>git clone http://www.github.com/mz2/imotifs</pre></li>
+<li>Follow the <a href="http://sparkle.andymatuschak.org/">the Sparkle framework</a> installation instructions.
+<li>Install <a href="http://brandonwalkin.com/bwtoolkit/">the BWToolkit framework</a> installation instructions.
 <li>Open iMotifs in Xcode: <pre>open imotifs/iMotifs.xcodeproj</pre></li>
 <li>Press the Build button.</li>
 </ol>
