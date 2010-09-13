@@ -1,18 +1,14 @@
-This repository contains the source code and installable packages of a Mac based nucleotide and protein sequence motif viewing and analysis environment <a href="#app">iMotifs</a> and <a href="#libxms">programming libraries</a> for reading and writing its native for several popular programming languages used in bioinformatics.
-
-h1(#app). iMotifs - sequence motif editor for the Mac
+h1. iMotifs - sequence motif editor for the Mac
 
 <img src="http://cloud.github.com/downloads/mz2/imotifs/imotifs-screenshot.png" width="460"/>
 
-*iMotifs* is a powerful yet easy to use sequence motif viewer and editor for the Apple Mac computers. iMotifs is a research tool for computational biologists that allows viewing, editing and analysing XMS formatted sequence motif set files (position weight matrices). 
-
-*Read the [[Getting Started]] guide for basic usage instructions.*
+*iMotifs* is a powerful yet easy to use sequence motif viewer and editor for the Apple Mac computers. iMotifs is a research tool for computational biologists that allows viewing, editing and analysing XMS formatted sequence motif set files (position weight matrices). *Read the [[Getting Started]] guide for basic usage instructions.*
 
 <a href="http://cloud.github.com/downloads/mz2/imotifs/iMotifs-0.2.4.dmg"><img style="vertical-align:middle;" src="http://imotifs.pearcomp.com/images/dmg032.png"/>Download iMotifs Version 0.2.4 from here.</a>
 
 *Installation*: double-click the downloaded DMG package in Finder and drag to Applications.
 
-h2(#libxms). LibXMS
+h2. LibXMS
 
 We provide an API for dealing with XMS formatted motif data with [[Perl]],[[Ruby]] and [[R]] languages for input and output of and visualisation of sequence logos of motifs. Java support for XMS is available as part of the <a href="http://www.biojava.org">Biojava</a> library.
 
@@ -20,7 +16,6 @@ Each of the libraries includes basic installation instructions, information abou
 * LibXMS for [[Perl]]
 * LibXMS for [[Ruby]]
 * LibXMS for [[R]]
-
 
 h2. iMotifs features
 
@@ -114,7 +109,7 @@ h2. Included libraries
 * <a href="http://www.sanger.ac.uk/Software/analysis/nmica/">NestedMICA</a> (<a href="http://nar.oxfordjournals.org/cgi/content/full/33/5/1445">Down et al, 2005</a>) motif inference. Note that the NestedMICA build currently included with iMotifs is <a href="http://www.derkholm.net/svn/repos/nmica/branches/mp4-13112008/">Matias Piipari's development branch</a>.  
 * a previously unpublished crossplatform (Java based) motif analysis package <a href="http://www.derkholm.net/svn/repos/nmica-extra/">nmica-extra</a> (includes motif alignment, sequence retrieval etc).
 
-*We'd also like to warmly thank the authors of the following libraries that are linked to and packaged with iMotifs:*
+We'd also like to warmly thank the authors of the following libraries that are linked to and packaged with iMotifs:
 
 * <a href="http://www.bioinformatics.org/biococoa/">BioCocoa</a>: sequence file parsing
 * <a href="http://github.com/aptiva/activerecord">ActiveRecord</a>: SQL database connectivity
