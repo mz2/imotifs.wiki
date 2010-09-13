@@ -1,4 +1,4 @@
-This repository contains a nucleotide and protein sequence motif viewing and analysis environment <a href="#app">iMotifs</a> and <a href="#libxms">programming libraries</a> for several popular programming languages used in bioinformatics.
+This repository contains the source code and installable packages of a Mac based nucleotide and protein sequence motif viewing and analysis environment <a href="#app">iMotifs</a> and <a href="#libxms">programming libraries</a> for reading and writing its native for several popular programming languages used in bioinformatics.
 
 h1(#app). iMotifs - sequence motif editor for the Mac
 
