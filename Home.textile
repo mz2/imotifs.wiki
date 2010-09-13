@@ -10,7 +10,9 @@ h1. iMotifs - sequence motif editor for the Mac
 
 h2. LibXMS
 
-We also provide an API for dealing with XMS formatted motif data with <a href="http://github.com/mz2/imotifs/tree/master/libxms-perl/">Perl</a>, <a href="http://github.com/mz2/imotifs/tree/master/libxms-ruby/">Ruby</a> and <a href="http://github.com/mz2/imotifs/tree/master/libxms-perl/R">R</a> languages for input and output of and visualisation of sequence logos. Java support for XMS is available as part of the <a href="http://www.biojava.org">Biojava</a> library.
+We provide an API for dealing with XMS formatted motif data with <a href="http://github.com/mz2/imotifs/tree/master/libxms-perl/">Perl</a>, <a href="http://github.com/mz2/imotifs/tree/master/libxms-ruby/">Ruby</a> and <a href="http://github.com/mz2/imotifs/tree/master/libxms-perl/R">R</a> languages for input and output of and visualisation of sequence logos. Java support for XMS is available as part of the <a href="http://www.biojava.org">Biojava</a> library.
+
+h2. iMotifs features
 
 h3. Viewing and editing
 
